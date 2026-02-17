@@ -1,73 +1,70 @@
-# Welcome to your Lovable project
+# Pomodoro Timer App
 
-## Project info
+A minimal, distraction-free Pomodoro timer designed for focused work sessions.  
+Built with a clean interface, neutral color palette, and thoughtful spacing to keep attention on what matters — getting work done.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## Overview
 
-There are several ways of editing your application.
+This application helps users manage focused work sessions using the Pomodoro Technique:
 
-**Use Lovable**
+- 25-minute focused work sessions  
+- 5-minute short breaks  
+- 15-minute long breaks after every 4 sessions  
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+It also includes task tracking and session statistics to monitor productivity over time.
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## Features
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 1. Timer
+- Circular / arc-based visual timer
+- Work, Short Break, and Long Break modes
+- Start / Pause control
+- Reset current session
+- Skip to next interval
+- Pomodoro cycle indicator (4-session cycle tracking)
+- Option to link an active task to the current session
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### 2. Task Management
+- Add new tasks
+- Mark tasks as complete
+- Delete tasks
+- Track completed Pomodoros per task
+- Select an active task for the current focus session
+- Data persists using localStorage
 
-Follow these steps:
+### 3. Session Statistics
+- Today's completed Pomodoros
+- Total focus time (hours & minutes)
+- Weekly productivity bar chart
+- Total sessions completed
+- Current streak tracking
+- All stats stored locally in the browser
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Design Philosophy
 
-# Step 3: Install the necessary dependencies.
-npm i
+- Minimal and distraction-free interface  
+- Muted gray and neutral color palette  
+- Generous whitespace for clarity  
+- Clean sans-serif typography  
+- Smooth, subtle UI transitions  
+- Single-page layout with tab-based navigation  
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+The goal is to create a calm environment that encourages deep focus.
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Tech Stack
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Vite – Fast development build tool
+- React – UI component architecture
+- TypeScript – Type safety and scalability
+- Tailwind CSS – Utility-first styling
+- shadcn/ui – Accessible and customizable UI components
+- Recharts – Weekly productivity visualization
+- localS
